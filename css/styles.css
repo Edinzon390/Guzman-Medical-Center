@@ -388,6 +388,11 @@
     .form-field textarea { min-height: 108px; resize: vertical; }
     .contact-form .button { justify-self: start; margin-top: 3px; }
     .form-note { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: .74rem; }
+    .privacy-consent { grid-template-columns: auto 1fr; align-items: start; gap: 10px; }
+    .privacy-consent input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--blue); }
+    .privacy-consent input:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    .privacy-consent label { font-size: .82rem; font-weight: 500; }
+    .privacy-consent a { color: var(--blue); font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
 
     .footer { padding: 24px 0; background: var(--footer-bg); color: white; }
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
@@ -395,7 +400,9 @@
     .footer .brand-caption { color: #aab6c5; }
     .footer p { margin: 0; color: #c1cbd7; font-size: .78rem; }
     .footer-address { color: #c1cbd7; font-size: .78rem; text-decoration: underline; text-underline-offset: 3px; }
+    .footer-policy { color: #c1cbd7; font-size: .78rem; text-decoration: underline; text-underline-offset: 3px; }
     .footer-address:hover { color: white; }
+    .footer-policy:hover { color: white; }
     .footer-socials { display: flex; align-items: center; gap: 12px; }
     .footer-socials a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border: 1px solid rgba(255, 255, 255, .35); border-radius: 50%; color: white; }
     .footer-socials a:hover { background: rgba(255, 255, 255, .12); }
@@ -454,6 +461,13 @@
     .contact-form input,
     .contact-form select,
     .contact-form textarea { transition: border-color .2s ease, box-shadow .2s ease; }
+    .privacy-page { padding: 76px 0 92px; background: linear-gradient(115deg, #f5f8fc 0%, #fff 72%); }
+    .privacy-content { max-width: 860px; }
+    .privacy-content h1 { margin: 14px 0 18px; font-size: clamp(2.2rem, 4vw, 3.3rem); letter-spacing: -.045em; line-height: 1.12; }
+    .privacy-content h2 { margin: 30px 0 8px; font-size: 1.3rem; line-height: 1.35; }
+    .privacy-content p { color: #465467; line-height: 1.8; }
+    .privacy-content .privacy-intro { margin-bottom: 28px; font-size: 1.08rem; }
+    .privacy-content a { overflow-wrap: anywhere; color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
     @media (max-width: 1320px) {
       .nav-links { gap: 18px; }
       .nav { min-height: 110px; gap: 12px; }
@@ -506,6 +520,7 @@
       .service-photo { min-height: 300px; }
       .contact { padding: 70px 0; }
       .contact-grid { gap: 30px; }
+      .privacy-page { padding: 60px 0 72px; }
       .visit-guide { padding: 22px 18px; }
       .visit-guide-grid { grid-template-columns: 1fr; }
       .contact-map-heading { align-items: flex-start; flex-direction: column; padding: 20px; }
