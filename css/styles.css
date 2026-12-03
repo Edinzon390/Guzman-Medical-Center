@@ -219,50 +219,47 @@
       .hero-slide { transition: none; }
     }
     .service-photo {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.35), rgba(18, 60, 114, 0.18)), url('../images/clinica-01.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.35), rgba(18, 60, 114, 0.18)), url('../images/culsultageneral.jpg');
     }
     .service-ultrasonido {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-02.jpg');
-    }
-    .service-sonografia {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-03.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/ultrasonido.jpg');
     }
     .service-emergencia {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.28), rgba(18, 60, 114, 0.08)), url('../images/clinica-04.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.28), rgba(18, 60, 114, 0.08)), url('../images/internamiento.jpg');
     }
     .service-rayos-x {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-05.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/Rayosx.jpg');
     }
     .service-internamiento {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-06.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/internamiento.jpg');
     }
     .service-papanicolaou {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-07.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/consultaespecializada.jpg');
     }
     .service-espirometria {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-01.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/consultaespecializada.jpg');
     }
     .service-laboratorio {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-02.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/laboratorioclinico.jpg');
     }
     .service-endoscopia {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-03.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/consultaespecializada.jpg');
     }
     .service-cirugia,
     .service-cirugia-general {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.3), rgba(18, 60, 114, 0.1)), url('../images/clinica-04.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.3), rgba(18, 60, 114, 0.1)), url('../images/consultaespecializada.jpg');
     }
     .service-cirugia-ortopedica {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-05.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/consultaespecializada.jpg');
     }
     .service-deteccion-ca-uterino {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-06.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/consultaespecializada.jpg');
     }
     .service-electrocardiografia {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-07.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/consultaespecializada.jpg');
     }
     .service-consulta {
-      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/clinica-01.jpg');
+      background-image: linear-gradient(135deg, rgba(18, 60, 114, 0.25), rgba(18, 60, 114, 0.08)), url('../images/culsultageneral.jpg');
     }
     .hero-badge {
       position: absolute;
